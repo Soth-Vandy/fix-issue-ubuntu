@@ -39,6 +39,8 @@ chmod +x install.sh
 bash install.sh
 ---
 
+---
+
 ## 🔄 Reboot (Recommended)
 After installation, reboot your system:
 ```bash
