@@ -16,45 +16,13 @@ It is designed for **Ubuntu running inside VMware Workstation**.
 
 ---
 
-## 🛠️ What This Script Does
-The script will:
-
-1. Update the package list
-2. Install:
-   - `open-vm-tools`
-   - `open-vm-tools-desktop`
-3. Start the VMware Tools service
-4. Enable the service to start automatically on boot
-
----
-
-## 📄 Script Content
-```bash
-#!/bin/bash
-
-echo "Make by: Soth Vandy"
-echo "Starting installation..."
-
-sudo apt update
-sudo apt install open-vm-tools open-vm-tools-desktop -y
-
-sudo systemctl start vmtoolsd
-sudo systemctl enable vmtoolsd
-
-echo "Installed successfully"
-echo "Fixed issue ubuntu"
-```
-
----
-
 ## ▶️ How to Use
 
 ### 1️⃣ Clone or download the script
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Soth-Vandy/fix-issue-ubuntu.git
+cd fix-issue-ubuntu
 ```
-Or place `install.sh` in any directory.
 
 ### 2️⃣ Make the script executable
 ```bash
@@ -63,9 +31,12 @@ chmod +x install.sh
 
 ### 3️⃣ Run the script
 ```bash
-sudo ./install.sh
+./install.sh
 ```
+### or
 
+```bash
+bash install.sh
 ---
 
 ## 🔄 Reboot (Recommended)
