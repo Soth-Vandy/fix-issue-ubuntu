@@ -37,8 +37,7 @@ chmod +x install.sh
 
 ```bash
 bash install.sh
----
-
+```
 ---
 
 ## 🔄 Reboot (Recommended)
